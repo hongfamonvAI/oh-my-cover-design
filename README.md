@@ -54,8 +54,12 @@
 
 ## 安装
 
+如果只是想先试效果、不想本地配置 Claude Code 或 Codex，可以直接在浏览器里[粘贴文章在线生成小红书封面提示词](https://socialistic.ai/zh/skill/oh-my-cover-design-e7949f?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=hyperlink)（支持上传人脸参考图和产品/UI 截图）。
+
+本地安装：
+
 ```bash
-git clone https://github.com/feitangyuan/oh-my-cover-design.git \
+git clone https://github.com/hongfamonvAI/oh-my-cover-design.git \
   ~/.claude/skills/cover-design-open
 ```
 
@@ -64,7 +68,7 @@ git clone https://github.com/feitangyuan/oh-my-cover-design.git \
 ```bash
 mkdir -p ~/.claude/skills/cover-design-open
 curl -o ~/.claude/skills/cover-design-open/SKILL.md \
-  https://raw.githubusercontent.com/feitangyuan/oh-my-cover-design/main/SKILL.md
+  https://raw.githubusercontent.com/hongfamonvAI/oh-my-cover-design/main/SKILL.md
 ```
 
 ---
